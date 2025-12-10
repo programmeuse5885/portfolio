@@ -9,6 +9,19 @@ $skills = [
     "Postman", "SQL", "Git", "HTML", "CSS"
 ];
 
+$socials = [
+    [
+        "label" => "GitHub",
+        "url" => "https://github.com/programmeuse5885"
+    ],
+    [
+        "label" => "TikTok",
+        "url" => "https://www.tiktok.com/@aprendiendoenbytes"
+    ],
+    // Puedes agregar más:
+    // ["label" => "Twitter", "url" => "https://twitter.com/..."]
+];
+
 $projects = [
     [
         "name" => "API de Productos Artesanales (Laravel)",
@@ -42,6 +55,15 @@ $projects = [
     <h1><?= $name ?></h1>
     <h2><?= $title ?></h2>
     <p><?= $description ?></p>
+
+    <div class="socials">
+        <?php foreach ($socials as $social): ?>
+            <a class="social-link" href="<?= $social['url'] ?>" target="_blank">
+                <?= $social['label'] ?>
+            </a>
+        <?php endforeach; ?>
+    </div>
+    
 </header>
 
 <section>

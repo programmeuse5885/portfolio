@@ -97,3 +97,21 @@ footer {
     color: white;
     font-size: 14px;
 }
+
+.socials {
+    margin-top: 15px;
+}
+
+.social-link {
+    margin-right: 12px;
+    padding: 6px 10px;
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.social-link:hover {
+    background: #444;
+}
